@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            "use strict"
+            let user = prompt("Login -  user", '');
+            if(user == "Admin"){
+                let passwrd = prompt("Password", '');
+                if(passwrd == "TheMaster"){
+                    alert("Welcome!");                    
+                }
+                else if(passwrd == "" || passwrd == null){
+                    alert("Cancelled");
+                }
+                else{
+                    alert("Wrong password");  
+                }
+            }   
+            else if(user == "" || user == null){
+                alert("Cancelled");
+            }
+            else {
+                alert("I dont know you");
+            }
+        </script>
+        <script>
+            let i =0;
+            while(i<10){
+                alert(i);
+                i++;
+            }
+        </script>
+    </body>
+</html>

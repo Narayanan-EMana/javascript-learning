@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            "use strict"
+            function ask (question, yes, no){
+                if (confirm(question)){
+                    yes();
+                }
+                else{
+                 no();   
+                }
+            }
+
+            function agree(){
+                alert("I Agree")
+            }
+
+            function no_agree(){
+                alert("I dont Agree")
+            }
+
+            ask("Do you agree??",agree, no_agree)
+        </script>
+    </body>
+</html>
